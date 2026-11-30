@@ -45,7 +45,7 @@
 - 🔭 **当前研究方向**：深度学习计算机视觉（Deep Learning & CV），专注 **工业化缺陷检测（Industrial Defect Detection）** 与视觉异常检测
 - 🏆 **算法竞赛**：**ACMer**，暂时退役了~
 - 🎮 **游戏开发**：**Game Developer**，喜欢把奇思妙想做成可交互的虚拟世界
-- 💻 **主力语言 & 前端**：`Python` · `C++` · `Java` · `React`（前端开发）
+- 💻 **主力语言 & 前端**：`Python` · `C++` · `React`（前端开发）
 - 🦆 **正在备考**：烤鸭雅思（IELTS），听读写说努力上岸中~
 - 🌐 **个人网站**：[re0x0.com](https://re0x0.com)
 - 💬 **QQ 交流**：[点击链接加我为 QQ 好友](https://qm.qq.com/q/dlvohR5mk8)
