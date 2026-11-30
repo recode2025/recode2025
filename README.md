@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/recode2025">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1100&color=FF85C0&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=48&lines=Hi+there%2C+I%27m+recode2025+%E2%9C%A6+%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E5%B0%8F%E7%AA%9D%E5%96%B5~;ACMer+%C2%B7+Game+Developer+%C2%B7+Deep+Learning+CV;Focusing+on+Industrial+Defect+Detection+%F0%9F%94%8D;Python+%C2%B7+C%2B%2B+%C2%B7+Java+%C2%B7+React+%7C+Building+Cool+Worlds+%E2%9C%A8;Preparing+for+IELTS+%F0%9F%A6%86+%E7%83%A4%E9%B8%AD%E5%A4%87%E8%80%83%E5%86%B2%E5%88%BA%E4%B8%AD~" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1100&color=FF85C0&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=48&lines=Hi+there%2C+I%27m+recode2025+%E2%9C%A6+%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E5%B0%8F%E7%AA%9D%E5%96%B5~;ACMer+%C2%B7+Game+Developer+%C2%B7+Deep+Learning+CV;Focusing+on+Industrial+Defect+Detection+%F0%9F%94%8D;Python+%C2%B7+C%2B%2B+%C2%B7+%7C+Building+Cool+Worlds+%E2%9C%A8;Preparing+for+IELTS+%F0%9F%A6%86+%E7%83%A4%E9%B8%AD%E5%A4%87%E8%80%83%E5%86%B2%E5%88%BA%E4%B8%AD~" alt="Typing SVG" />
   </a>
 </p>
 
