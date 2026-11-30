@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/recode2025">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1100&color=FF85C0&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=48&lines=Hi+there%2C+I%27m+recode2025+%E2%9C%A6+%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E5%B0%8F%E7%AA%9D%E5%96%B5~;ACMer+%C2%B7+Game+Developer+%C2%B7+Deep+Learning+CV;Focusing+on+Industrial+Defect+Detection+%F0%9F%94%8D;Python+%C2%B7+C%2B%2B+%C2%B7+Java+%C2%B7+React+%7C+Building+Cool+Worlds+%E2%9C%A8;Preparing+for+IELTS+%F0%9F%A6%86+%E7%83%A4%E9%B8%AD%E5%A4%87%E8%80%83%E5%86%B2%E5%88%BA%E4%B8%AD~" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1100&color=FF85C0&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=48&lines=Hi+there%2C+I%27m+recode2025+%E2%9C%A6+%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E5%B0%8F%E7%AA%9D%E5%96%B5~;ACMer+%C2%B7+Game+Developer+%C2%B7+Deep+Learning+CV;Focusing+on+Industrial+Defect+Detection+%F0%9F%94%8D;Python+%C2%B7+C%2B%2B+%C2%B7+%7C+Building+Cool+Worlds+%E2%9C%A8;Preparing+for+IELTS+%F0%9F%A6%86+%E7%83%A4%E9%B8%AD%E5%A4%87%E8%80%83%E5%86%B2%E5%88%BA%E4%B8%AD~" alt="Typing SVG" />
   </a>
 </p>
 
@@ -36,16 +36,20 @@
 </p>
 
 <!-- About Me Section -->
-<img align="right" width="265" src="./assets/avatar.jpg" alt="recode2025 avatar" />
-
 ### ✦ About Me · 关于我
 
-你好呀，欢迎来到 **recode2025** 的星屑空间喵~ ✨
+<p align="center">
+  <img src="./assets/avatar.jpg" width="210" alt="recode2025 avatar" />
+</p>
+
+<p align="center">
+  你好呀，欢迎来到 <strong>recode2025</strong> 的星屑空间喵~ ✨
+</p>
 
 - 🔭 **当前研究方向**：深度学习计算机视觉（Deep Learning & CV），专注 **工业化缺陷检测（Industrial Defect Detection）** 与视觉异常检测
-- 🏆 **算法竞赛**：**ACMer**，热爱数据结构、算法设计与高效 `C++` 求解
+- 🏆 **算法竞赛**：**ACMer**，暂时退役了~
 - 🎮 **游戏开发**：**Game Developer**，喜欢把奇思妙想做成可交互的虚拟世界
-- 💻 **主力语言 & 前端**：`Python` · `C++` · `Java` · `React`（前端开发）
+- 💻 **主力语言 & 前端**：`Python` · `C++` · `React`（前端开发）
 - 🦆 **正在备考**：烤鸭雅思（IELTS），听读写说努力上岸中~
 - 🌐 **个人网站**：[re0x0.com](https://re0x0.com)
 - 💬 **QQ 交流**：[点击链接加我为 QQ 好友](https://qm.qq.com/q/dlvohR5mk8)
@@ -66,8 +70,6 @@ class Recode2025:
         return "Training models, solving problems, crafting games & prepping IELTS ✨"
 ```
 
-<br clear="right"/>
-
 <p align="center">
   <img src="./assets/divider.svg" alt="sakura divider" width="100%" />
 </p>
@@ -75,10 +77,10 @@ class Recode2025:
 <!-- Research & Interests Cards -->
 ### ✦ Focus & Exploration · 探索领域
 
-| 🔬 Deep Learning & CV | 🏆 Competitive Programming | 🎮 Game Development |
-| :---: | :---: | :---: |
-| **工业化缺陷检测** | **ACMer · 算法竞赛** | **独立 / 技术向游戏开发** |
-| 视觉缺陷检测、异常定位、目标检测与分割、工业场景轻量化部署与高鲁棒性推理 | 享受思考与 AC 的瞬间，擅长用 `C++` 构建高效算法与竞赛数据结构 | 探索玩法设计、交互体验与程序化机制，把脑海中的幻想落地成游戏 |
+|                     🔬 Deep Learning & CV                     | 🏆 Competitive Programming |                      🎮 Game Development                      |
+| :----------------------------------------------------------: | :-----------------------: | :----------------------------------------------------------: |
+|                      **工业化缺陷检测**                      |   **ACMer · 算法竞赛**    |                  **独立 / 技术向游戏开发**                   |
+| 视觉缺陷检测、异常定位、目标检测与分割、工业场景轻量化部署与高鲁棒性推理 |        暂时退役喵~        | 探索玩法设计、交互体验与程序化机制，把脑海中的幻想落地成游戏 |
 
 <p align="center">
   <img src="./assets/divider.svg" alt="sakura divider" width="100%" />
@@ -120,11 +122,11 @@ class Recode2025:
 
 <div align="center">
 
-| 名称 | 传送门 | 简介 |
-| :--- | :---: | :--- |
-| 🌸 **re0x0** | [![re0x0.com](https://img.shields.io/badge/Visit-re0x0.com-ff85c0?style=flat-square&logo=safari&logoColor=white&labelColor=2b2d5c)](https://re0x0.com) | 个人主页 / 站点入口 |
-| 💬 **QQ 交流** | [![Add QQ Friend](https://img.shields.io/badge/QQ-%E7%82%B9%E5%87%BB%E5%8A%A0%E6%88%91%E5%A5%BD%E5%8F%8B-12B7F5?style=flat-square&logo=tencentqq&logoColor=white&labelColor=2b2d5c)](https://qm.qq.com/q/dlvohR5mk8) | 点击链接加我为 QQ 好友，欢迎技术/竞赛/游戏/烤鸭交流~ |
-| ✨ *More Coming Soon...* | `stay tuned` | 更多项目与小站建设中喵~ |
+| 名称                    |                            传送门                            | 简介                                                 |
+| :---------------------- | :----------------------------------------------------------: | :--------------------------------------------------- |
+| 🌸 **re0x0**             | [![re0x0.com](https://img.shields.io/badge/Visit-re0x0.com-ff85c0?style=flat-square&logo=safari&logoColor=white&labelColor=2b2d5c)](https://re0x0.com) | 个人主页 / 站点入口                                  |
+| 💬 **QQ 交流**           | [![Add QQ Friend](https://img.shields.io/badge/QQ-%E7%82%B9%E5%87%BB%E5%8A%A0%E6%88%91%E5%A5%BD%E5%8F%8B-12B7F5?style=flat-square&logo=tencentqq&logoColor=white&labelColor=2b2d5c)](https://qm.qq.com/q/dlvohR5mk8) | 点击链接加我为 QQ 好友，欢迎技术/竞赛/游戏/烤鸭交流~ |
+| ✨ *More Coming Soon...* |                         `stay tuned`                         | 更多项目与小站建设中喵~                              |
 
 </div>
 
