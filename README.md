@@ -78,7 +78,7 @@ class Recode2025:
 | 🔬 Deep Learning & CV | 🏆 Competitive Programming | 🎮 Game Development |
 | :---: | :---: | :---: |
 | **工业化缺陷检测** | **ACMer · 算法竞赛** | **独立 / 技术向游戏开发** |
-| 视觉缺陷检测、异常定位、目标检测与分割、工业场景轻量化部署与高鲁棒性推理 | 享受思考与 AC 的瞬间，擅长用 `C++` 构建高效算法与竞赛数据结构 | 探索玩法设计、交互体验与程序化机制，把脑海中的幻想落地成游戏 |
+| 视觉缺陷检测、异常定位、目标检测与分割、工业场景轻量化部署与高鲁棒性推理 | 暂时退役喵~ | 探索玩法设计、交互体验与程序化机制，把脑海中的幻想落地成游戏 |
 
 <p align="center">
   <img src="./assets/divider.svg" alt="sakura divider" width="100%" />
