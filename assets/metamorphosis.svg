@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 156" width="100%" height="156">
+  <defs>
+    <!-- Deep twilight card background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191628" />
+      <stop offset="50%" stop-color="#251d3a" />
+      <stop offset="100%" stop-color="#1a172b" />
+    </linearGradient>
+
+    <!-- Subtle radial sakura aura behind title -->
+    <radialGradient id="centerGlow" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#ff85c0" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#b388ff" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#191628" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Animated border gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff85c0" stop-opacity="0.7" />
+      <stop offset="35%" stop-color="#c77dff" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#7ee8fa" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#ff85c0" stop-opacity="0.7" />
+    </linearGradient>
+
+    <!-- Flowing shimmer text gradient -->
+    <linearGradient id="titleGrad" x1="-100%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#ffb7d5" />
+      <stop offset="25%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#d2a8ff" />
+      <stop offset="75%" stop-color="#89e5ff" />
+      <stop offset="100%" stop-color="#ffb7d5" />
+      <animate attributeName="x1" values="-100%;0%;-100%" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="200%;300%;200%" dur="7s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Wing gradient -->
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff94c2" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#c77dff" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#7ee8fa" stop-opacity="0.75" />
+    </linearGradient>
+
+    <!-- Soft neon bloom -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="152" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="2" y="2" width="896" height="152" rx="18" ry="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.6" />
+
+  <g clip-path="url(#cardClip)">
+    <!-- Soft center nebula glow -->
+    <rect x="0" y="0" width="900" height="156" fill="url(#centerGlow)" />
+
+    <!-- Subtle inner double corner frames -->
+    <path d="M22,42 L22,22 L42,22" fill="none" stroke="#ff94c2" stroke-width="1.2" opacity="0.55" />
+    <path d="M878,42 L878,22 L858,22" fill="none" stroke="#c77dff" stroke-width="1.2" opacity="0.55" />
+    <path d="M22,114 L22,134 L42,134" fill="none" stroke="#c77dff" stroke-width="1.2" opacity="0.55" />
+    <path d="M878,114 L878,134 L858,134" fill="none" stroke="#7ee8fa" stroke-width="1.2" opacity="0.55" />
+
+    <!-- Drifting luminous particles -->
+    <circle cx="150" cy="128" r="2" fill="#ffb7d5" opacity="0.6">
+      <animate attributeName="cy" values="145;18" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="290" cy="135" r="1.6" fill="#d2a8ff" opacity="0.55">
+      <animate attributeName="cy" values="150;12" dur="6.5s" begin="1.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.8;0" dur="6.5s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="620" cy="140" r="1.8" fill="#89e5ff" opacity="0.55">
+      <animate attributeName="cy" values="150;15" dur="7.2s" begin="0.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0" dur="7.2s" begin="0.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="755" cy="130" r="2.2" fill="#ff94c2" opacity="0.6">
+      <animate attributeName="cy" values="148;14" dur="8.6s" begin="2.1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0" dur="8.6s" begin="2.1s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Left glowing butterfly (symbol of metamorphosis) -->
+    <g transform="translate(104, 78)" filter="url(#softGlow)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="3.6s" repeatCount="indefinite" />
+        <!-- Left wings -->
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1,1;0.68,1;1,1" dur="2.2s" repeatCount="indefinite" />
+          <path d="M-2,0 C-18,-26 -42,-20 -34,2 C-28,14 -12,10 -2,4 Z" fill="url(#wingGrad)" opacity="0.88" />
+          <path d="M-2,4 C-18,12 -30,28 -14,32 C-4,34 0,20 -2,8 Z" fill="#c77dff" opacity="0.72" />
+        </g>
+        <!-- Right wings -->
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1,1;0.68,1;1,1" dur="2.2s" repeatCount="indefinite" />
+          <path d="M2,0 C18,-26 42,-20 34,2 C28,14 12,10 2,4 Z" fill="url(#wingGrad)" opacity="0.88" />
+          <path d="M2,4 C18,12 30,28 14,32 C4,34 0,20 2,8 Z" fill="#ff85c0" opacity="0.72" />
+        </g>
+        <!-- Body -->
+        <ellipse cx="0" cy="6" rx="2.1" ry="12" fill="#fff0f6" />
+      </g>
+    </g>
+
+    <!-- Right glowing butterfly (mirrored, gentle phase offset) -->
+    <g transform="translate(796, 78)" filter="url(#softGlow)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,4;0,-4;0,4" dur="3.6s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.72,1;1,1;0.72,1" dur="2.2s" repeatCount="indefinite" />
+          <path d="M-2,0 C-18,-26 -42,-20 -34,2 C-28,14 -12,10 -2,4 Z" fill="url(#wingGrad)" opacity="0.88" />
+          <path d="M-2,4 C-18,12 -30,28 -14,32 C-4,34 0,20 -2,8 Z" fill="#ff85c0" opacity="0.72" />
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.72,1;1,1;0.72,1" dur="2.2s" repeatCount="indefinite" />
+          <path d="M2,0 C18,-26 42,-20 34,2 C28,14 12,10 2,4 Z" fill="url(#wingGrad)" opacity="0.88" />
+          <path d="M2,4 C18,12 30,28 14,32 C4,34 0,20 2,8 Z" fill="#7ee8fa" opacity="0.72" />
+        </g>
+        <ellipse cx="0" cy="6" rx="2.1" ry="12" fill="#fff0f6" />
+      </g>
+    </g>
+
+    <!-- Twinkling 4-point stars -->
+    <g transform="translate(198, 40)">
+      <path d="M0,-7 L1.8,-1.8 L7,0 L1.8,1.8 L0,7 L-1.8,1.8 L-7,0 L-1.8,-1.8 Z" fill="#ffb7d5">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite" />
+      </path>
+    </g>
+    <g transform="translate(702, 42)">
+      <path d="M0,-6 L1.5,-1.5 L6,0 L1.5,1.5 L0,6 L-1.5,1.5 L-6,0 L-1.5,-1.5 Z" fill="#89e5ff">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.9s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Main Title: METAMORPHOSIS -->
+    <text x="450" y="76" text-anchor="middle"
+      font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif"
+      font-size="38" font-weight="700" letter-spacing="10"
+      fill="url(#titleGrad)" filter="url(#softGlow)">
+      METAMORPHOSIS
+    </text>
+
+    <!-- Delicate decorative divider line -->
+    <line x1="255" y1="95" x2="405" y2="95" stroke="#ff94c2" stroke-width="1" opacity="0.55" />
+    <path d="M450,89 L454,95 L450,101 L446,95 Z" fill="#ffb7d5" opacity="0.9">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite" />
+    </path>
+    <line x1="495" y1="95" x2="645" y2="95" stroke="#c77dff" stroke-width="1" opacity="0.55" />
+
+    <!-- Subtitle: 蜕 变 -->
+    <text x="450" y="126" text-anchor="middle"
+      font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Serif SC', sans-serif"
+      font-size="18" font-weight="600" letter-spacing="8"
+      fill="#f3e8ff" opacity="0.95">
+      ✦  蜕 变  ·  破 茧 成 蝶  ✦
+    </text>
+  </g>
+</svg>
