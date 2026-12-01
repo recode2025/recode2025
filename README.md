@@ -77,10 +77,17 @@ class Recode2025:
 <!-- Research & Interests Cards -->
 ### ✦ Focus & Exploration · 探索领域
 
+<<<<<<< HEAD
 |                     🔬 Deep Learning & CV                     | 🏆 Competitive Programming |                      🎮 Game Development                      |
 | :----------------------------------------------------------: | :-----------------------: | :----------------------------------------------------------: |
 |                      **工业化缺陷检测**                      |   **ACMer · 算法竞赛**    |                  **独立 / 技术向游戏开发**                   |
 | 视觉缺陷检测、异常定位、目标检测与分割、工业场景轻量化部署与高鲁棒性推理 |        暂时退役喵~        | 探索玩法设计、交互体验与程序化机制，把脑海中的幻想落地成游戏 |
+=======
+| 🔬 Deep Learning & CV | 🏆 Competitive Programming | 🎮 Game Development |
+| :---: | :---: | :---: |
+| **工业化缺陷检测** | **ACMer · 算法竞赛** | **独立 / 技术向游戏开发** |
+| 视觉缺陷检测、异常定位、目标检测与分割、工业场景轻量化部署与高鲁棒性推理 | 暂时退役喵~ | 探索玩法设计、交互体验与程序化机制，把脑海中的幻想落地成游戏 |
+>>>>>>> 928a813da3aeb0441839929f15d0c0f2a45251c5
 
 <p align="center">
   <img src="./assets/divider.svg" alt="sakura divider" width="100%" />
@@ -138,8 +145,8 @@ class Recode2025:
 ### ✦ GitHub Telemetry · 活跃度看板
 
 <p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=recode2025&show_icons=true&hide_border=true&bg_color=1e1b2e&title_color=ff94c2&text_color=e2d9f3&icon_color=c77dff&ring_color=ff85c0" alt="recode2025 GitHub stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=recode2025&layout=compact&hide_border=true&bg_color=1e1b2e&title_color=ff94c2&text_color=e2d9f3" alt="Top Languages" />
+  <img src="https://ghstats.dev/api/card?username=recode2025&theme=catppuccin" alt="recode2025 GitHub stats" />
+  <img src="https://ghstats.dev/api/langs?username=recode2025&theme=catppuccin&layout=compact" alt="Top Languages" />
 </p>
 
 <p align="center">
