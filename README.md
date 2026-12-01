@@ -145,11 +145,6 @@ class Recode2025:
 ### ✦ GitHub Telemetry · 活跃度看板
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=recode2025&theme=catppuccin" alt="recode2025 GitHub stats" />
-  <img src="https://ghstats.dev/api/langs?username=recode2025&theme=catppuccin&layout=compact" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=recode2025&hide_border=true&background=1e1b2e&ring=ff85c0&fire=ff94c2&currStreakLabel=c77dff&sideLabels=e2d9f3&dates=a99ec2&currStreakNum=ffffff&sideNums=ffffff&stroke=2e294e" alt="GitHub Streak" />
 </p>
 
